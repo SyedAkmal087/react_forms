@@ -1,0 +1,16 @@
+.menu {
+  position: absolute;
+  width: 200px;
+  max-width: 250px;
+  background-color: rgb(255, 253, 253);
+  border: 1px solid black;
+}
+.btn {
+  text-align: start;
+  padding: 0.5rem 2rem;
+  font-size: small;
+}
+
+.btn:hover {
+  background-color: rgb(221, 220, 220);
+}
